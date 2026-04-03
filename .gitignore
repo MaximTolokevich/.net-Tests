@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/MyProject.Tests/bin/Debug/net8.0
+/MyProject.Tests/obj
